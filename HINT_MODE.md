@@ -126,4 +126,4 @@ seconds.
 
 ## Open questions
 
-None. All decisions are made.
+None. All decisions are made
